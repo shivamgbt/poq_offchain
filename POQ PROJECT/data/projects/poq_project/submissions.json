@@ -1,0 +1,86 @@
+[
+  {
+    "item_id": "img_001",
+    "submissions": [
+      { "user_id": "u1", "label": "DOG", "stake": 9 },
+      { "user_id": "u2", "label": "DOG", "stake": 7 },
+      { "user_id": "u3", "label": "CAT", "stake": 6 },
+      { "user_id": "u4", "label": "DOG", "stake": 5 },
+      { "user_id": "u5", "label": "CAT", "stake": 5 },
+      { "user_id": "u6", "label": "DOG", "stake": 8 },
+      { "user_id": "u7", "label": "DOG", "stake": 7 }
+    ]
+  },
+  {
+    "item_id": "img_002",
+    "submissions": [
+      { "user_id": "u1", "label": "CAT", "stake": 8 },
+      { "user_id": "u2", "label": "CAT", "stake": 7 },
+      { "user_id": "u3", "label": "DOG", "stake": 6 },
+      { "user_id": "u4", "label": "CAT", "stake": 5 },
+      { "user_id": "u5", "label": "DOG", "stake": 5 },
+      { "user_id": "u6", "label": "CAT", "stake": 9 },
+      { "user_id": "u7", "label": "CAT", "stake": 8 }
+    ]
+  },
+  {
+    "item_id": "img_003",
+    "submissions": [
+      { "user_id": "u1", "label": "DOG", "stake": 8 },
+      { "user_id": "u2", "label": "CAT", "stake": 6 },
+      { "user_id": "u3", "label": "CAT", "stake": 6 },
+      { "user_id": "u4", "label": "CAT", "stake": 5 },
+      { "user_id": "u5", "label": "DOG", "stake": 5 },
+      { "user_id": "u6", "label": "DOG", "stake": 9 },
+      { "user_id": "u7", "label": "DOG", "stake": 7 }
+    ]
+  },
+  {
+    "item_id": "img_004",
+    "submissions": [
+      { "user_id": "u1", "label": "CAT", "stake": 7 },
+      { "user_id": "u2", "label": "DOG", "stake": 10 },
+      { "user_id": "u3", "label": "CAT", "stake": 6 },
+      { "user_id": "u4", "label": "DOG", "stake": 6 },
+      { "user_id": "u5", "label": "CAT", "stake": 5 },
+      { "user_id": "u6", "label": "DOG", "stake": 9 },
+      { "user_id": "u7", "label": "DOG", "stake": 9 }
+    ]
+  },
+  {
+    "item_id": "img_005",
+    "submissions": [
+      { "user_id": "u1", "label": "DOG", "stake": 9 },
+      { "user_id": "u2", "label": "DOG", "stake": 7 },
+      { "user_id": "u3", "label": "DOG", "stake": 6 },
+      { "user_id": "u4", "label": "CAT", "stake": 5 },
+      { "user_id": "u5", "label": "CAT", "stake": 5 },
+      { "user_id": "u6", "label": "DOG", "stake": 10 },
+      { "user_id": "u7", "label": "DOG", "stake": 8 }
+    ]
+  },
+  {
+    "item_id": "img_006",
+    "submissions": [
+      { "user_id": "u1", "label": "CAT", "stake": 8 },
+      { "user_id": "u2", "label": "DOG", "stake": 7 },
+      { "user_id": "u3", "label": "CAT", "stake": 6 },
+      { "user_id": "u4", "label": "DOG", "stake": 6 },
+      { "user_id": "u5", "label": "CAT", "stake": 5 },
+      { "user_id": "u6", "label": "CAT", "stake": 5 },
+      { "user_id": "u7", "label": "DOG", "stake": 7 }
+    ]
+  },
+  {
+    "item_id": "img_007",
+    "submissions": [
+      { "user_id": "u1", "label": "DOG", "stake": 8 },
+      { "user_id": "u2", "label": "CAT", "stake": 7 },
+      { "user_id": "u3", "label": "DOG", "stake": 6 },
+      { "user_id": "u4", "label": "CAT", "stake": 5 },
+      { "user_id": "u5", "label": "CAT", "stake": 5 },
+      { "user_id": "u6", "label": "DOG", "stake": 9 },
+      { "user_id": "u7", "label": "DOG", "stake": 7 }
+    ]
+  }
+]

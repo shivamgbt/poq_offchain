@@ -1,0 +1,79 @@
+[
+  {
+    "user_id": "u1",
+    "pin": "101",
+    "role": "user",
+    "reputation": 86.89999999999992,
+    "balance": 468.9
+  },
+  {
+    "user_id": "u2",
+    "pin": "102",
+    "role": "user",
+    "reputation": 92.79999999999994,
+    "balance": 354.45
+  },
+  {
+    "user_id": "u3",
+    "pin": "103",
+    "role": "user",
+    "reputation": 41.80000000000004,
+    "balance": 41.2
+  },
+  {
+    "user_id": "u4",
+    "pin": "104",
+    "role": "user",
+    "reputation": 88.0,
+    "balance": 100.0
+  },
+  {
+    "user_id": "u5",
+    "pin": "105",
+    "role": "user",
+    "reputation": 44.10000000000008,
+    "balance": -31.25
+  },
+  {
+    "user_id": "u6",
+    "pin": "106",
+    "role": "user",
+    "reputation": 100.0,
+    "balance": 648.8
+  },
+  {
+    "user_id": "u7",
+    "pin": "107",
+    "role": "user",
+    "reputation": 96.59999999999988,
+    "balance": 546.6
+  },
+  {
+    "user_id": "u8",
+    "pin": "108",
+    "role": "user",
+    "reputation": 86.0,
+    "balance": 100.0
+  },
+  {
+    "user_id": "u9",
+    "pin": "109",
+    "role": "user",
+    "reputation": 55.0,
+    "balance": 100.0
+  },
+  {
+    "user_id": "u10",
+    "pin": "110",
+    "role": "user",
+    "reputation": 88.0,
+    "balance": 1500.0
+  },
+  {
+    "user_id": "admin",
+    "pin": "321",
+    "role": "admin",
+    "reputation": 100.0,
+    "balance": 0.0
+  }
+]
